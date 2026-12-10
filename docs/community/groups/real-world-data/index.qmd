@@ -12,7 +12,8 @@ The real-world-data group is about the use of Clojure for data and science probl
 The group usually meets every Friday, 18:00 [UTC time zone](https://time.is/utc),
 except for some special meetings.
 
-* December 4th, 2026 - meeting 8333 - agenda: discussed at the Zulip chat - :calendar: [event](https://clojureverse.org/t/clojure-real-world-data-83)
+* December 4th, 2026 - meeting 84 - agenda: discussed at the Zulip chat - :calendar: [event](https://clojureverse.org/t/clojure-real-world-data-84)
+* December 4th, 2026 - meeting 83
 * *skipped* November 27th
 * November 20th, 2026 - meeting 82 - agenda: discussed at the Zulip chat
 * *skipped* November 13th
